@@ -43,7 +43,8 @@ public class App
 			}
 		}
     }
-	
+
+	//Adding Employee methods
 	static void addEmployee() {
 		Session session = factory.openSession();
 		Transaction transaction = session.beginTransaction();
